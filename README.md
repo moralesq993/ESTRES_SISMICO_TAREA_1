@@ -1,4 +1,3 @@
-[README.md.md](https://github.com/user-attachments/files/25914250/README.md.md)
 # Caracterización del estrés sísmico en Costa Rica
 
 ## Introducción
